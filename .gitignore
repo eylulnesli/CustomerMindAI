@@ -1,0 +1,31 @@
+# API keys and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Dataset and generated data
+data/*.csv
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Generated analysis and evaluation data
+outputs/
+evaluation/*.csv
+evaluation/*.json
+evaluation/*.xlsx

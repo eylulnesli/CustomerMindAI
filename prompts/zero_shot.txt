@@ -1,0 +1,10 @@
+Analyze the following fashion customer review.
+
+Identify:
+1. Overall sentiment (Positive, Negative, Neutral, or Mixed).
+2. Main topics discussed in the review.
+3. Customer needs and expectations.
+4. Main complaints, if any.
+5. Suggested business actions.
+
+Customer review:
